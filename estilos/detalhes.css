@@ -1,0 +1,40 @@
+@import url('index.css'); /* Reaproveita o estilo base */
+
+.detalhes {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 2rem;
+  padding: 2rem;
+  flex-wrap: wrap;
+}
+
+.btn {
+  background-color: yellow;
+  color: black;
+}
+.detalhes img {
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+  width: 200px;
+}
+
+.info {
+  max-width: 400px;
+}
+
+.info h2 {
+  font-size: 2rem;
+  color: yellow;
+}
+
+.descricao {
+  margin: 1rem 0;
+  color: #ddd;
+}
+
+.preco {
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: yellow;
+}

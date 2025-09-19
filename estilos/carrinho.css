@@ -1,0 +1,47 @@
+@import url('index.css'); /* aproveita estilos */
+
+main {
+  padding: 2rem;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-size: 1.8rem;
+  color: yellow;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #2a2a2a;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+
+table th, table td {
+  border: 1px solid #444;
+  padding: 0.8rem;
+  text-align: center;
+  color: #eee;
+}
+
+table th {
+  background: #111;
+}
+
+.resumo {
+  text-align: right;
+  margin-top: 1rem;
+}
+
+.resumo p {
+  font-size: 1.2rem;
+  margin-bottom: 0.8rem;
+}
+
+.btn {
+  background-color: yellow;
+  color: black;
+}
